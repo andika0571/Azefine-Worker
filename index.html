@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Azefine Worker - Solusi Bisnis & Teknologi</title>
+    <meta name="description" content="Penyedia jasa dan produk fisik di bidang teknologi, sistem, dan operasional.">
+    <meta property="og:title" content="Azefine Worker - Solusi Bisnis & Teknologi">
+    <meta property="og:description" content="Penyedia jasa dan produk fisik di bidang teknologi, sistem, dan operasional.">
+    
+    <!-- Custom Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%230F766E%22><path d=%22M12 2L2 7l10 5 10-5-10-5zm0 9l2.5-1.25L12 12l-2.5-2.25L12 11zm0 2.5l-5-2.5-5 2.5L12 22l10-8.5-5-2.5-5 2.5z%22/></svg>">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                DEFAULT: '#0D9488', // Teal 600 - Lebih cerah dan modern
+                dark: '#115E59',    // Teal 800 - Deep Professional
+                darker: '#042F2E',  // Teal 950 - Hampir hitam, mewah
+                light: '#99F6E4',   // Teal 200 - Aksen lembut
+                surface: '#F0FDFA', // Teal 50 - Background sangat muda
+              },
+              accent: {
+                DEFAULT: '#F59E0B', // Amber 500 - Golden look (lebih mewah dari orange biasa)
+                hover: '#D97706',   // Amber 600
+                light: '#FEF3C7',   // Amber 100
+              },
+              darkbg: '#0F172A',    // Slate 900 - Rich Dark Mode
+              cardbg: '#1E293B',    // Slate 800 - Card Dark Mode
+            },
+            fontFamily: {
+              sans: ['"Inter"', 'sans-serif'], 
+              display: ['"Inter"', 'sans-serif'], 
+            },
+            boxShadow: {
+              'card': '0 10px 30px -5px rgba(0, 0, 0, 0.05)',
+              'glow': '0 0 25px rgba(13, 148, 136, 0.3)',
+              'float': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+            },
+            backgroundImage: {
+              'hero-gradient': 'linear-gradient(135deg, #F0FDFA 0%, #FFFFFF 100%)',
+              'hero-gradient-dark': 'linear-gradient(135deg, #0F172A 0%, #115E59 100%)',
+              'brand-gradient': 'linear-gradient(to right, #0D9488, #0F766E)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+      
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #F8FAFC; 
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #CBD5E1; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94A3B8; 
+      }
+      
+      .dark ::-webkit-scrollbar-thumb {
+         background: #334155;
+      }
+      
+      /* Smooth Text Rendering */
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 dark:bg-darkbg text-slate-800 dark:text-slate-200 transition-colors duration-300 antialiased selection:bg-brand-light selection:text-brand-dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
